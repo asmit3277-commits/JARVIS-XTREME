@@ -1,0 +1,2 @@
+OPENROUTER_API_KEY = "YOUR_API_KEY_HERE"
+MODEL = "openai/gpt-4o-mini"
